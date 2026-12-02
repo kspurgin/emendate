@@ -18,8 +18,21 @@ RSpec.describe Emendate::UnprocessableTagger do
       end
     end
 
-    context "when unprocessable" do
+    context "when unprocessable (1XXX-XX)" do
       let(:string) { "1XXX-XX" }
+
+      it "returns unprocessable" do
+        expect(result).to be_a(Dry::Monads::Failure)
+        res = result.failure
+        expect(res.types).to eq([:unprocessable_date_type])
+        warnings = ["Unprocessable string"]
+        expect(res.warnings).to eq(warnings)
+        expect(res.lexeme).to eq(string)
+      end
+    end
+
+    context "when unprocessable (1/23/?)" do
+      let(:string) { "1/23/?" }
 
       it "returns unprocessable" do
         expect(result).to be_a(Dry::Monads::Failure)
