@@ -72,6 +72,12 @@ module Emendate
         proc { tag_numeric_month }
       when /^year number1or2$/
         proc { tag_year_plus_numeric_month_season_or_year }
+      when /^number1or2 hyphen number1or2$/
+        proc do
+          year = Emendate::ShortYearHandler.call(result[2])
+          result.replace_x_with_new(x: result[2], new: year)
+          result.collapse_segment(result[1], :forward)
+        end
       when /^number1or2$/
         proc do
           year = Emendate::ShortYearHandler.call(result[0])

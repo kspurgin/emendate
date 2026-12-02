@@ -9,6 +9,15 @@ RSpec.describe Emendate::DatePartTagger do
   let(:result) { subject.value! }
   let(:types) { result.types }
 
+  context "with 7/69" do
+    let(:string) { "7/69" }
+
+    it "tags month year" do
+      expect(types).to eq(%i[month year])
+      expect(result.lexeme).to eq(string)
+    end
+  end
+
   context "with ###" do
     let(:string) { "999" }
 
