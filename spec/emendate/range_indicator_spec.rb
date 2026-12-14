@@ -9,6 +9,15 @@ RSpec.describe Emendate::RangeIndicator do
 
   let(:type_string) { subject.type_string }
 
+  context "without range present ('/3972)" do
+    let(:str) { "'/3972" }
+
+    it "returns original" do
+      expect(type_string).to eq("apostrophe unknown year_date_type")
+      expect(subject.lexeme).to eq(str)
+    end
+  end
+
   context "without range present (circa 202127)" do
     let(:str) { "circa 202127" }
 

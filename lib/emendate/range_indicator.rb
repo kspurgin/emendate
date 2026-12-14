@@ -16,8 +16,7 @@ module Emendate
     end
 
     def call
-      kill_unhandled_range_indicators if has_range_indicator? &&
-        unhandled_mode == :collapse_unhandled
+      kill_unhandled_range_indicators if has_range_indicator?
       collapse_ranges while has_range_indicator?
       validate
 
@@ -34,12 +33,14 @@ module Emendate
     def kill_unhandled_range_indicators
       result.select { |seg| seg.type == :range_indicator }
         .each do |ri|
-          next unless result.previous_segment(ri)&.type == :unknown ||
-            result.next_segment(ri)&.type == :unknown
+          next unless !result.previous_segment(ri)&.date_type? ||
+            !result.next_segment(ri)&.date_type?
 
           result.replace_x_with_derived_new_type(x: ri, type: :unknown)
         end
     end
+
+    def includes_date?(arr) = arr.any? { |e| e.date_type? }
 
     def collapsible_and_or_date?
       Emendate.options.and_or_date_handling == :single_range &&
