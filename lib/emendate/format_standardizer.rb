@@ -148,7 +148,7 @@ module Emendate
     end
 
     def add_century_after_first_number
-      century = result[-1].dup
+      century = result.find { |t| t.type == :century }.dup
       century.reset_lexeme
       centuryless = result.find { |t| t.type == :number1or2 }
       result.insert(result.ins_pt(centuryless), century)
