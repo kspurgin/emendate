@@ -11,7 +11,8 @@ module Emendate
         and_or_date_handling: :single_range,
         bce_handling: :naive,
         before_date_treatment: :point,
-        max_output_dates: 1
+        max_output_dates: 1,
+        final_check_failure_handling: :collapse_unhandled
       }
       SUFFIX = "T00:00:00.000Z"
 
