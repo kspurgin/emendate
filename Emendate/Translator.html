@@ -6,13 +6,13 @@
 <title>
   Class: Emendate::Translator
   
-    &mdash; Documentation by YARD 0.9.36
+    &mdash; Documentation by YARD 0.9.47
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Emendate::Translator";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -94,7 +96,8 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/emendate/translator.rb</dd>
+    <dd>lib/emendate/translator.rb
+</dd>
   </dl>
   
 </div>
@@ -137,6 +140,7 @@
 
       
     </ul>
+    
   
     <h2>
       Instance Method Summary
@@ -186,14 +190,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>A new instance of Translator.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>A new instance of Translator.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 <div id="constructor_details" class="method_details_list">
@@ -210,9 +213,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns a new instance of Translator.</p>
-
+    <p>Returns a new instance of Translator.</p>
 
   </div>
 </div>
@@ -335,20 +336,12 @@
 32
 33
 34
-35
-36
-37
-38
-39</pre>
+35</pre>
     </td>
     <td>
       <pre class="code"><span class="info file"># File 'lib/emendate/translator.rb', line 29</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_call'>call</span>
-  <span class='kw'>if</span> <span class='id identifier rubyid_processed'>processed</span><span class='period'>.</span><span class='id identifier rubyid_state'>state</span> <span class='op'>==</span> <span class='symbol'>:final_check_failure</span>
-    <span class='kw'>return</span> <span class='id identifier rubyid_translate_failure'>translate_failure</span><span class='lparen'>(</span><span class='id identifier rubyid_processed'>processed</span><span class='rparen'>)</span>
-  <span class='kw'>end</span>
-
   <span class='id identifier rubyid_dates_to_map'>dates_to_map</span><span class='lparen'>(</span><span class='id identifier rubyid_processed'>processed</span><span class='period'>.</span><span class='id identifier rubyid_result'>result</span><span class='period'>.</span><span class='id identifier rubyid_dates'>dates</span><span class='rparen'>)</span>
     <span class='period'>.</span><span class='id identifier rubyid_map'>map</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_pdate'>pdate</span><span class='op'>|</span> <span class='id identifier rubyid_translate_date'>translate_date</span><span class='lparen'>(</span><span class='id identifier rubyid_pdate'>pdate</span><span class='rparen'>)</span> <span class='rbrace'>}</span>
     <span class='period'>.</span><span class='id identifier rubyid_each'>each</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_result'>result</span><span class='op'>|</span> <span class='id identifier rubyid_translation'>translation</span><span class='period'>.</span><span class='id identifier rubyid_add_value'>add_value</span><span class='lparen'>(</span><span class='id identifier rubyid_result'>result</span><span class='rparen'>)</span> <span class='rbrace'>}</span>
@@ -365,9 +358,9 @@
 </div>
 
       <div id="footer">
-  Generated on Wed Aug 21 21:17:39 2024 by
+  Generated on Tue Dec 15 20:04:19 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.36 (ruby-2.7.8).
+  0.9.47 (ruby-2.7.8).
 </div>
 
     </div>

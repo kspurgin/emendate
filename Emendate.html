@@ -6,13 +6,13 @@
 <title>
   Module: Emendate
   
-    &mdash; Documentation by YARD 0.9.36
+    &mdash; Documentation by YARD 0.9.47
   
 </title>
 
-  <link rel="stylesheet" href="css/style.css" type="text/css" />
+  <link rel="stylesheet" href="css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="css/common.css" type="text/css" />
+  <link rel="stylesheet" href="css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Emendate";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -93,8 +95,9 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/emendate.rb<span class="defines">,<br />
-  lib/emendate/errors.rb,<br /> lib/emendate/result.rb,<br /> lib/emendate/options.rb,<br /> lib/emendate/version.rb,<br /> lib/emendate/examples.rb,<br /> lib/emendate/date_utils.rb,<br /> lib/emendate/error_util.rb,<br /> lib/emendate/translator.rb,<br /> lib/emendate/parsed_date.rb,<br /> lib/emendate/translators.rb,<br /> lib/emendate/examples/csv.rb,<br /> lib/emendate/examples/row.rb,<br /> lib/emendate/subsourceable.rb,<br /> lib/emendate/date_segmenter.rb,<br /> lib/emendate/range_indicator.rb,<br /> lib/emendate/token_collapser.rb,<br /> lib/emendate/date_part_tagger.rb,<br /> lib/emendate/edtf_set_handler.rb,<br /> lib/emendate/examples/row_set.rb,<br /> lib/emendate/options_contract.rb,<br /> lib/emendate/translators/edtf.rb,<br /> lib/emendate/examples/taggable.rb,<br /> lib/emendate/month_day_analyzer.rb,<br /> lib/emendate/ordinal_translator.rb,<br /> lib/emendate/short_year_handler.rb,<br /> lib/emendate/format_standardizer.rb,<br /> lib/emendate/segment/month_alpha.rb,<br /> lib/emendate/examples/example_set.rb,<br /> lib/emendate/segment/season_alpha.rb,<br /> lib/emendate/segment_set_editable.rb,<br /> lib/emendate/translators/abstract.rb,<br /> lib/emendate/unprocessable_tagger.rb,<br /> lib/emendate/untokenizable_tagger.rb,<br /> lib/emendate/translators/edtf/year.rb,<br /> lib/emendate/examples/date_testable.rb,<br /> lib/emendate/examples/result_testable.rb,<br /> lib/emendate/translators/edtf/century.rb,<br /> lib/emendate/examples/testable_example.rb,<br /> lib/emendate/segment/uncertainty_digits.rb,<br /> lib/emendate/translators/edtf/year_month.rb,<br /> lib/emendate/examples/translation_testable.rb,<br /> lib/emendate/translators/edtf/known_unknown.rb,<br /> lib/emendate/translators/edtf/year_month_day.rb,<br /> lib/emendate/translators/lyrasis_pseudo_edtf.rb,<br /> lib/emendate/translators/collectionspace/year.rb,<br /> lib/emendate/translators/collectionspace/error.rb,<br /> lib/emendate/translators/collectionspace/range.rb,<br /> lib/emendate/translators/collectionspace/decade.rb,<br /> lib/emendate/translators/lyrasis_pseudo_edtf/year.rb,<br /> lib/emendate/translators/lyrasis_pseudo_edtf/range.rb,<br /> lib/emendate/translators/collectionspace/year_month.rb,<br /> lib/emendate/translators/collectionspace/year_season.rb,<br /> lib/emendate/translators/lyrasis_pseudo_edtf/century.rb,<br /> lib/emendate/translators/collectionspace/known_unknown.rb,<br /> lib/emendate/translators/collectionspace/untokenizable.rb,<br /> lib/emendate/translators/collectionspace/year_month_day.rb,<br /> lib/emendate/translators/lyrasis_pseudo_edtf/year_month.rb,<br /> lib/emendate/translators/lyrasis_pseudo_edtf/known_unknown.rb,<br /> lib/emendate/translators/lyrasis_pseudo_edtf/year_month_day.rb</span>
+    <dd>lib/emendate.rb<span class="defines">,<br>
+  lib/emendate/errors.rb,<br> lib/emendate/result.rb,<br> lib/emendate/options.rb,<br> lib/emendate/version.rb,<br> lib/emendate/examples.rb,<br> lib/emendate/date_utils.rb,<br> lib/emendate/error_util.rb,<br> lib/emendate/translator.rb,<br> lib/emendate/parsed_date.rb,<br> lib/emendate/translators.rb,<br> lib/emendate/examples/csv.rb,<br> lib/emendate/examples/row.rb,<br> lib/emendate/subsourceable.rb,<br> lib/emendate/date_segmenter.rb,<br> lib/emendate/token_collapser.rb,<br> lib/emendate/date_part_tagger.rb,<br> lib/emendate/edtf_set_handler.rb,<br> lib/emendate/examples/row_set.rb,<br> lib/emendate/options_contract.rb,<br> lib/emendate/translators/edtf.rb,<br> lib/emendate/examples/taggable.rb,<br> lib/emendate/month_day_analyzer.rb,<br> lib/emendate/ordinal_translator.rb,<br> lib/emendate/short_year_handler.rb,<br> lib/emendate/format_standardizer.rb,<br> lib/emendate/segment/month_alpha.rb,<br> lib/emendate/examples/example_set.rb,<br> lib/emendate/segment/season_alpha.rb,<br> lib/emendate/segment_set_editable.rb,<br> lib/emendate/translators/abstract.rb,<br> lib/emendate/unprocessable_tagger.rb,<br> lib/emendate/untokenizable_tagger.rb,<br> lib/emendate/translators/edtf/year.rb,<br> lib/emendate/examples/date_testable.rb,<br> lib/emendate/examples/result_testable.rb,<br> lib/emendate/translators/edtf/century.rb,<br> lib/emendate/examples/testable_example.rb,<br> lib/emendate/segment/uncertainty_digits.rb,<br> lib/emendate/translators/edtf/year_month.rb,<br> lib/emendate/examples/translation_testable.rb,<br> lib/emendate/translators/edtf/known_unknown.rb,<br> lib/emendate/translators/edtf/year_month_day.rb,<br> lib/emendate/translators/lyrasis_pseudo_edtf.rb,<br> lib/emendate/translators/collectionspace/year.rb,<br> lib/emendate/translators/collectionspace/error.rb,<br> lib/emendate/translators/collectionspace/range.rb,<br> lib/emendate/translators/collectionspace/decade.rb,<br> lib/emendate/translators/lyrasis_pseudo_edtf/year.rb,<br> lib/emendate/translators/lyrasis_pseudo_edtf/range.rb,<br> lib/emendate/translators/collectionspace/year_month.rb,<br> lib/emendate/translators/collectionspace/year_season.rb,<br> lib/emendate/translators/lyrasis_pseudo_edtf/century.rb,<br> lib/emendate/translators/collectionspace/known_unknown.rb,<br> lib/emendate/translators/collectionspace/untokenizable.rb,<br> lib/emendate/translators/collectionspace/year_month_day.rb,<br> lib/emendate/translators/lyrasis_pseudo_edtf/year_month.rb,<br> lib/emendate/translators/lyrasis_pseudo_edtf/known_unknown.rb,<br> lib/emendate/translators/lyrasis_pseudo_edtf/year_month_day.rb</span>
+
 </dd>
   </dl>
   
@@ -108,7 +111,7 @@
     
   
     
-      <strong class="classes">Classes:</strong> <span class='object_link'><a href="Emendate/DatePartTagger.html" title="Emendate::DatePartTagger (class)">DatePartTagger</a></span>, <span class='object_link'><a href="Emendate/DateSegmenter.html" title="Emendate::DateSegmenter (class)">DateSegmenter</a></span>, <span class='object_link'><a href="Emendate/DateTypeCreationError.html" title="Emendate::DateTypeCreationError (class)">DateTypeCreationError</a></span>, <span class='object_link'><a href="Emendate/DecadeTypeError.html" title="Emendate::DecadeTypeError (class)">DecadeTypeError</a></span>, <span class='object_link'><a href="Emendate/DerivedSegmentError.html" title="Emendate::DerivedSegmentError (class)">DerivedSegmentError</a></span>, <span class='object_link'><a href="Emendate/EdtfSetHandler.html" title="Emendate::EdtfSetHandler (class)">EdtfSetHandler</a></span>, <span class='object_link'><a href="Emendate/EmptyTestSetError.html" title="Emendate::EmptyTestSetError (class)">EmptyTestSetError</a></span>, <span class='object_link'><a href="Emendate/ForbiddenSegmentAdditionError.html" title="Emendate::ForbiddenSegmentAdditionError (class)">ForbiddenSegmentAdditionError</a></span>, <span class='object_link'><a href="Emendate/FormatStandardizer.html" title="Emendate::FormatStandardizer (class)">FormatStandardizer</a></span>, <span class='object_link'><a href="Emendate/ImpossibleCollapseError.html" title="Emendate::ImpossibleCollapseError (class)">ImpossibleCollapseError</a></span>, <span class='object_link'><a href="Emendate/InvalidDateError.html" title="Emendate::InvalidDateError (class)">InvalidDateError</a></span>, <span class='object_link'><a href="Emendate/MillenniumTypeError.html" title="Emendate::MillenniumTypeError (class)">MillenniumTypeError</a></span>, <span class='object_link'><a href="Emendate/MonthAlpha.html" title="Emendate::MonthAlpha (class)">MonthAlpha</a></span>, <span class='object_link'><a href="Emendate/MonthDayAnalyzer.html" title="Emendate::MonthDayAnalyzer (class)">MonthDayAnalyzer</a></span>, <span class='object_link'><a href="Emendate/MonthDayError.html" title="Emendate::MonthDayError (class)">MonthDayError</a></span>, <span class='object_link'><a href="Emendate/MonthDayYearError.html" title="Emendate::MonthDayYearError (class)">MonthDayYearError</a></span>, <span class='object_link'><a href="Emendate/MonthLiteralError.html" title="Emendate::MonthLiteralError (class)">MonthLiteralError</a></span>, <span class='object_link'><a href="Emendate/NonDateTypeError.html" title="Emendate::NonDateTypeError (class)">NonDateTypeError</a></span>, <span class='object_link'><a href="Emendate/Options.html" title="Emendate::Options (class)">Options</a></span>, <span class='object_link'><a href="Emendate/OptionsContract.html" title="Emendate::OptionsContract (class)">OptionsContract</a></span>, <span class='object_link'><a href="Emendate/OrdinalTranslator.html" title="Emendate::OrdinalTranslator (class)">OrdinalTranslator</a></span>, <span class='object_link'><a href="Emendate/ParsedDate.html" title="Emendate::ParsedDate (class)">ParsedDate</a></span>, <span class='object_link'><a href="Emendate/PreferredMdyOrderInvalidError.html" title="Emendate::PreferredMdyOrderInvalidError (class)">PreferredMdyOrderInvalidError</a></span>, <span class='object_link'><a href="Emendate/QualifierTypeError.html" title="Emendate::QualifierTypeError (class)">QualifierTypeError</a></span>, <span class='object_link'><a href="Emendate/RangeIndicator.html" title="Emendate::RangeIndicator (class)">RangeIndicator</a></span>, <span class='object_link'><a href="Emendate/RangeStartOpenError.html" title="Emendate::RangeStartOpenError (class)">RangeStartOpenError</a></span>, <span class='object_link'><a href="Emendate/Result.html" title="Emendate::Result (class)">Result</a></span>, <span class='object_link'><a href="Emendate/SeasonAlpha.html" title="Emendate::SeasonAlpha (class)">SeasonAlpha</a></span>, <span class='object_link'><a href="Emendate/SeasonLiteralError.html" title="Emendate::SeasonLiteralError (class)">SeasonLiteralError</a></span>, <span class='object_link'><a href="Emendate/ShortYearHandler.html" title="Emendate::ShortYearHandler (class)">ShortYearHandler</a></span>, <span class='object_link'><a href="Emendate/TokenCollapser.html" title="Emendate::TokenCollapser (class)">TokenCollapser</a></span>, <span class='object_link'><a href="Emendate/TokenLexemeError.html" title="Emendate::TokenLexemeError (class)">TokenLexemeError</a></span>, <span class='object_link'><a href="Emendate/TokenTypeError.html" title="Emendate::TokenTypeError (class)">TokenTypeError</a></span>, <span class='object_link'><a href="Emendate/Translator.html" title="Emendate::Translator (class)">Translator</a></span>, <span class='object_link'><a href="Emendate/UncertaintyDigits.html" title="Emendate::UncertaintyDigits (class)">UncertaintyDigits</a></span>, <span class='object_link'><a href="Emendate/UnexpectedPluralizedYearPatternError.html" title="Emendate::UnexpectedPluralizedYearPatternError (class)">UnexpectedPluralizedYearPatternError</a></span>, <span class='object_link'><a href="Emendate/UnprocessableTagger.html" title="Emendate::UnprocessableTagger (class)">UnprocessableTagger</a></span>, <span class='object_link'><a href="Emendate/UnsegmentableDatePatternError.html" title="Emendate::UnsegmentableDatePatternError (class)">UnsegmentableDatePatternError</a></span>, <span class='object_link'><a href="Emendate/UntaggableDatePatternError.html" title="Emendate::UntaggableDatePatternError (class)">UntaggableDatePatternError</a></span>, <span class='object_link'><a href="Emendate/UntokenizableTagger.html" title="Emendate::UntokenizableTagger (class)">UntokenizableTagger</a></span>
+      <strong class="classes">Classes:</strong> <span class='object_link'><a href="Emendate/DatePartTagger.html" title="Emendate::DatePartTagger (class)">DatePartTagger</a></span>, <span class='object_link'><a href="Emendate/DateSegmenter.html" title="Emendate::DateSegmenter (class)">DateSegmenter</a></span>, <span class='object_link'><a href="Emendate/DateTypeCreationError.html" title="Emendate::DateTypeCreationError (class)">DateTypeCreationError</a></span>, <span class='object_link'><a href="Emendate/DecadeTypeError.html" title="Emendate::DecadeTypeError (class)">DecadeTypeError</a></span>, <span class='object_link'><a href="Emendate/DerivedSegmentError.html" title="Emendate::DerivedSegmentError (class)">DerivedSegmentError</a></span>, <span class='object_link'><a href="Emendate/EdtfSetHandler.html" title="Emendate::EdtfSetHandler (class)">EdtfSetHandler</a></span>, <span class='object_link'><a href="Emendate/EmptyTestSetError.html" title="Emendate::EmptyTestSetError (class)">EmptyTestSetError</a></span>, <span class='object_link'><a href="Emendate/ForbiddenSegmentAdditionError.html" title="Emendate::ForbiddenSegmentAdditionError (class)">ForbiddenSegmentAdditionError</a></span>, <span class='object_link'><a href="Emendate/FormatStandardizer.html" title="Emendate::FormatStandardizer (class)">FormatStandardizer</a></span>, <span class='object_link'><a href="Emendate/ImpossibleCollapseError.html" title="Emendate::ImpossibleCollapseError (class)">ImpossibleCollapseError</a></span>, <span class='object_link'><a href="Emendate/InvalidDateError.html" title="Emendate::InvalidDateError (class)">InvalidDateError</a></span>, <span class='object_link'><a href="Emendate/MillenniumTypeError.html" title="Emendate::MillenniumTypeError (class)">MillenniumTypeError</a></span>, <span class='object_link'><a href="Emendate/MonthAlpha.html" title="Emendate::MonthAlpha (class)">MonthAlpha</a></span>, <span class='object_link'><a href="Emendate/MonthDayAnalyzer.html" title="Emendate::MonthDayAnalyzer (class)">MonthDayAnalyzer</a></span>, <span class='object_link'><a href="Emendate/MonthDayError.html" title="Emendate::MonthDayError (class)">MonthDayError</a></span>, <span class='object_link'><a href="Emendate/MonthDayYearError.html" title="Emendate::MonthDayYearError (class)">MonthDayYearError</a></span>, <span class='object_link'><a href="Emendate/MonthLiteralError.html" title="Emendate::MonthLiteralError (class)">MonthLiteralError</a></span>, <span class='object_link'><a href="Emendate/NonDateTypeError.html" title="Emendate::NonDateTypeError (class)">NonDateTypeError</a></span>, <span class='object_link'><a href="Emendate/Options.html" title="Emendate::Options (class)">Options</a></span>, <span class='object_link'><a href="Emendate/OptionsContract.html" title="Emendate::OptionsContract (class)">OptionsContract</a></span>, <span class='object_link'><a href="Emendate/OrdinalTranslator.html" title="Emendate::OrdinalTranslator (class)">OrdinalTranslator</a></span>, <span class='object_link'><a href="Emendate/ParsedDate.html" title="Emendate::ParsedDate (class)">ParsedDate</a></span>, <span class='object_link'><a href="Emendate/PreferredMdyOrderInvalidError.html" title="Emendate::PreferredMdyOrderInvalidError (class)">PreferredMdyOrderInvalidError</a></span>, <span class='object_link'><a href="Emendate/QualifierTypeError.html" title="Emendate::QualifierTypeError (class)">QualifierTypeError</a></span>, <span class='object_link'><a href="Emendate/RangeStartOpenError.html" title="Emendate::RangeStartOpenError (class)">RangeStartOpenError</a></span>, <span class='object_link'><a href="Emendate/Result.html" title="Emendate::Result (class)">Result</a></span>, <span class='object_link'><a href="Emendate/SeasonAlpha.html" title="Emendate::SeasonAlpha (class)">SeasonAlpha</a></span>, <span class='object_link'><a href="Emendate/SeasonLiteralError.html" title="Emendate::SeasonLiteralError (class)">SeasonLiteralError</a></span>, <span class='object_link'><a href="Emendate/ShortYearHandler.html" title="Emendate::ShortYearHandler (class)">ShortYearHandler</a></span>, <span class='object_link'><a href="Emendate/TokenCollapser.html" title="Emendate::TokenCollapser (class)">TokenCollapser</a></span>, <span class='object_link'><a href="Emendate/TokenLexemeError.html" title="Emendate::TokenLexemeError (class)">TokenLexemeError</a></span>, <span class='object_link'><a href="Emendate/TokenTypeError.html" title="Emendate::TokenTypeError (class)">TokenTypeError</a></span>, <span class='object_link'><a href="Emendate/Translator.html" title="Emendate::Translator (class)">Translator</a></span>, <span class='object_link'><a href="Emendate/UncertaintyDigits.html" title="Emendate::UncertaintyDigits (class)">UncertaintyDigits</a></span>, <span class='object_link'><a href="Emendate/UnexpectedPluralizedYearPatternError.html" title="Emendate::UnexpectedPluralizedYearPatternError (class)">UnexpectedPluralizedYearPatternError</a></span>, <span class='object_link'><a href="Emendate/UnprocessableTagger.html" title="Emendate::UnprocessableTagger (class)">UnprocessableTagger</a></span>, <span class='object_link'><a href="Emendate/UnsegmentableDatePatternError.html" title="Emendate::UnsegmentableDatePatternError (class)">UnsegmentableDatePatternError</a></span>, <span class='object_link'><a href="Emendate/UntaggableDatePatternError.html" title="Emendate::UntaggableDatePatternError (class)">UntaggableDatePatternError</a></span>, <span class='object_link'><a href="Emendate/UntokenizableTagger.html" title="Emendate::UntokenizableTagger (class)">UntokenizableTagger</a></span>
     
   
 </p>
@@ -124,11 +127,12 @@
         <dt id="PROCESSING_STEPS-constant" class="">PROCESSING_STEPS =
           <div class="docstring">
   <div class="discussion">
-    
-<p>Steps called by ProcessingManager. Key is the step processing class. Value is the state recorded if the step completes successfully or used to indicate the step in which processing failed</p>
-
-<p>Also used when running tests/examples to convert test strings into segment sets appropriate for input for a given test.</p>
-
+    <p>Steps called by ProcessingManager. Key is the step processing
+class. Value is the state recorded if the step completes
+successfully or used to indicate the step in which processing
+failed</p>
+<p>Also used when running tests/examples to convert test strings into
+segment sets appropriate for input for a given test.</p>
 
   </div>
 </div>
@@ -152,7 +156,7 @@
   <span class='const'>Emendate</span><span class='op'>::</span><span class='const'>LetterCTagger</span> <span class='op'>=&gt;</span> <span class='symbol'>:letter_c_tagged</span><span class='comma'>,</span>
   <span class='const'>Emendate</span><span class='op'>::</span><span class='const'><span class='object_link'><a href="Emendate/DatePartTagger.html" title="Emendate::DatePartTagger (class)">DatePartTagger</a></span></span> <span class='op'>=&gt;</span> <span class='symbol'>:date_parts_tagged</span><span class='comma'>,</span>
   <span class='const'>Emendate</span><span class='op'>::</span><span class='const'><span class='object_link'><a href="Emendate/DateSegmenter.html" title="Emendate::DateSegmenter (class)">DateSegmenter</a></span></span> <span class='op'>=&gt;</span> <span class='symbol'>:dates_segmented</span><span class='comma'>,</span>
-  <span class='const'>Emendate</span><span class='op'>::</span><span class='const'><span class='object_link'><a href="Emendate/RangeIndicator.html" title="Emendate::RangeIndicator (class)">RangeIndicator</a></span></span> <span class='op'>=&gt;</span> <span class='symbol'>:ranges_indicated</span><span class='comma'>,</span>
+  <span class='const'>Emendate</span><span class='op'>::</span><span class='const'>RangeIndicator</span> <span class='op'>=&gt;</span> <span class='symbol'>:ranges_indicated</span><span class='comma'>,</span>
   <span class='const'>Emendate</span><span class='op'>::</span><span class='const'>TokenCleaner</span> <span class='op'>=&gt;</span> <span class='symbol'>:cleaned</span>
 <span class='rbrace'>}</span></pre></dd>
       
@@ -200,9 +204,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Use this command to get a <span class='object_link'><a href="Emendate/Result.html" title="Emendate::Result (class)">Result</a></span>: parsed date data in a structured format you can do useful stuff with.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Use this command to get a <span class='object_link'><a href="Emendate/Result.html" title="Emendate::Result (class)">Result</a></span>: parsed date data in a structured format you can do useful stuff with.</p></div></span>
   
 </li>
 
@@ -224,14 +226,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Use this command to parse a date string and convert the result into an expression of the date in a given dialect.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Use this command to parse a date string and convert the result into an expression of the date in a given dialect.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
     <h2>
       Dev/debugging commands for individual strings
@@ -257,9 +258,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Use this command to quickly determine whether the date string can be lexed (broken into its meaningful segments) for processing.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Use this command to quickly determine whether the date string can be lexed (broken into its meaningful segments) for processing.</p></div></span>
   
 </li>
 
@@ -281,9 +280,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>A quick representation of the segment types produced by the lex command.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>A quick representation of the segment types produced by the lex command.</p></div></span>
   
 </li>
 
@@ -305,9 +302,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Get the input segments for the given target.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Get the input segments for the given target.</p></div></span>
   
 </li>
 
@@ -329,14 +324,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Use this command to explore how a given date string is processed, in detail.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Use this command to explore how a given date string is processed, in detail.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
     <h2>
       Batch processing commands, for use in scripts
@@ -362,9 +356,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Original strings.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Original strings.</p></div></span>
   
 </li>
 
@@ -386,14 +378,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Original strings.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Original strings.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
     <h2>
       Instance Method Summary
@@ -425,6 +416,7 @@
 
       
     </ul>
+    
   
 
 
@@ -446,9 +438,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns original strings.</p>
-
+    <p>Returns original strings.</p>
 
   </div>
 </div>
@@ -506,9 +496,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>original strings</p>
-</div>
+        <div class='inline'><p>original strings</p></div>
       
     </li>
   
@@ -560,9 +548,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns original strings.</p>
-
+    <p>Returns original strings.</p>
 
   </div>
 </div>
@@ -620,9 +606,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>original strings</p>
-</div>
+        <div class='inline'><p>original strings</p></div>
       
     </li>
   
@@ -682,9 +666,10 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Use this command to quickly determine whether the date string can be lexed (broken into its meaningful segments) for processing. This is generally the first thing to try when adding handling for a new date pattern</p>
-
+    <p>Use this command to quickly determine whether the date string can
+be lexed (broken into its meaningful segments) for processing.
+This is generally the first thing to try when adding handling for
+a new date pattern</p>
 
   </div>
 </div>
@@ -716,9 +701,8 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the initial Segments derived from date string</p>
-</div>
+        <div class='inline'><p>the initial Segments
+derived from date string</p></div>
       
     </li>
   
@@ -756,9 +740,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>A quick representation of the segment types produced by the lex command</p>
-
+    <p>A quick representation of the segment types produced by the lex command</p>
 
   </div>
 </div>
@@ -787,9 +769,8 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>See <a href="https://github.com/kspurgin/emendate/blob/main/docs/options.adoc" target="_parent" title="options documentation">options documentation</a></p>
-</div>
+        <div class='inline'><p>See
+<a href="https://github.com/kspurgin/emendate/blob/main/docs/options.adoc" target="_parent" title="options documentation">options documentation</a></p></div>
       
     </li>
   
@@ -806,9 +787,8 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>orig string, delim value, comma-separated list of the types returned by calling <span class='object_link'><a href="#lex-instance_method" title="Emendate#lex (method)">#lex</a></span> on str</p>
-</div>
+        <div class='inline'><p>orig string, delim value, comma-separated list of the
+types returned by calling <span class='object_link'><a href="#lex-instance_method" title="Emendate#lex (method)">#lex</a></span> on str</p></div>
       
     </li>
   
@@ -848,9 +828,11 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Use this command to get a <span class='object_link'><a href="Emendate/Result.html" title="Emendate::Result (class)">Result</a></span>: parsed date data in a structured format you can do useful stuff with. The intent of this command is to mirror the behavior of the <a href="https://github.com/alexduryee/timetwister" target="_parent" title="Timetwister">Timetwister</a> parse command. It&#39;s not fully there yet, but returns something similar.</p>
-
+    <p>Use this command to get a <span class='object_link'><a href="Emendate/Result.html" title="Emendate::Result (class)">Result</a></span>: parsed date data in a
+structured format you can do useful stuff with. The intent of this
+command is to mirror the behavior of the
+<a href="https://github.com/alexduryee/timetwister" target="_parent" title="Timetwister">Timetwister</a> parse
+command. It's not fully there yet, but returns something similar.</p>
 
   </div>
 </div>
@@ -919,9 +901,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Get the input segments for the given target. Runs all steps prior to the target.</p>
-
+    <p>Get the input segments for the given target. Runs all steps prior to the
+target.</p>
 
   </div>
 </div>
@@ -939,9 +920,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>original date string</p>
-</div>
+        <div class='inline'><p>original date string</p></div>
       
     </li>
   
@@ -955,9 +934,10 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the <span class='object_link'><a href="#PROCESSING_STEPS-constant" title="Emendate::PROCESSING_STEPS (constant)">processing step</a></span> to get input segments for. All steps prior to the target will be carried out, and the result that would normally be passed to the target will be returned</p>
-</div>
+        <div class='inline'><p>the <span class='object_link'><a href="#PROCESSING_STEPS-constant" title="Emendate::PROCESSING_STEPS (constant)">processing step</a></span>
+to get input segments for. All steps prior to the target will be
+carried out, and the result that would normally be passed to the target
+will be returned</p></div>
       
     </li>
   
@@ -973,9 +953,8 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>See <a href="https://github.com/kspurgin/emendate/blob/main/docs/options.adoc" target="_parent" title="options documentation">options documentation</a></p>
-</div>
+        <div class='inline'><p>See
+<a href="https://github.com/kspurgin/emendate/blob/main/docs/options.adoc" target="_parent" title="options documentation">options documentation</a></p></div>
       
     </li>
   
@@ -992,9 +971,9 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>for all targets other than Lexer, will return the result of the processing step prior to the target</p>
-</div>
+        <div class='inline'><p>for all targets other than
+Lexer, will return the result of the processing step prior to
+the target</p></div>
       
     </li>
   
@@ -1006,9 +985,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if target is Lexer</p>
-</div>
+        <div class='inline'><p>if target is Lexer</p></div>
       
     </li>
   
@@ -1080,9 +1057,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Use this command to explore how a given date string is processed, in detail. Primarily used for development and debugging</p>
-
+    <p>Use this command to explore how a given date string is processed, in
+detail. Primarily used for development and debugging</p>
 
   </div>
 </div>
@@ -1189,9 +1165,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Use this command to parse a date string and convert the result into an expression of the date in a given dialect.</p>
-
+    <p>Use this command to parse a date string and convert the result into an
+expression of the date in a given dialect.</p>
 
   </div>
 </div>
@@ -1209,9 +1184,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>to translate</p>
-</div>
+        <div class='inline'><p>to translate</p></div>
       
     </li>
   
@@ -1227,9 +1200,8 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>of <span class='object_link'><a href="Emendate/Options.html" title="Emendate::Options (class)">Options</a></span>; Indication of the dialect is required</p>
-</div>
+        <div class='inline'><p>of <span class='object_link'><a href="Emendate/Options.html" title="Emendate::Options (class)">Options</a></span>; Indication of the dialect is
+required</p></div>
       
     </li>
   
@@ -1277,9 +1249,9 @@
 </div>
 
       <div id="footer">
-  Generated on Wed Aug 21 21:17:39 2024 by
+  Generated on Tue Dec 15 20:04:18 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.36 (ruby-2.7.8).
+  0.9.47 (ruby-2.7.8).
 </div>
 
     </div>

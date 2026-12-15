@@ -6,13 +6,13 @@
 <title>
   Module: Emendate::SegmentSetEditable
   
-    &mdash; Documentation by YARD 0.9.36
+    &mdash; Documentation by YARD 0.9.47
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Emendate::SegmentSetEditable";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -78,16 +80,15 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/emendate/segment_set_editable.rb</dd>
+    <dd>lib/emendate/segment_set_editable.rb
+</dd>
   </dl>
   
 </div>
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>Methods for manipulating the segments in a SegmentSet</p>
-
+    <p>Methods for manipulating the segments in a SegmentSet</p>
 
   </div>
 </div>
@@ -126,9 +127,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Finds all segments of the given type and collapses each in the given direction.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Finds all segments of the given type and collapses each in the given direction.</p></div></span>
   
 </li>
 
@@ -150,9 +149,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Collapses first and last tokens inward, keeping the types of the tokens each is collapsed into.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Collapses first and last tokens inward, keeping the types of the tokens each is collapsed into.</p></div></span>
   
 </li>
 
@@ -174,9 +171,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Derives a single token from the first and second tokens in the result, keeping the second token&#39;s type.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Derives a single token from the first and second tokens in the result, keeping the second token's type.</p></div></span>
   
 </li>
 
@@ -198,9 +193,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Derives a single token from the last and next-to-last tokens in the result, keeping the next-to-last token&#39;s type.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Derives a single token from the last and next-to-last tokens in the result, keeping the next-to-last token's type.</p></div></span>
   
 </li>
 
@@ -222,9 +215,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Derive a single segment by collapsing the given segment into an adjacent segment.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Derive a single segment by collapsing the given segment into an adjacent segment.</p></div></span>
   
 </li>
 
@@ -246,9 +237,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Derives a single token from 2 or more tokens, keeping the first token&#39;s type.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Derives a single token from 2 or more tokens, keeping the first token's type.</p></div></span>
   
 </li>
 
@@ -270,9 +259,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Derives a single token from 2 or more tokens, keeping the final token&#39;s type.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Derives a single token from 2 or more tokens, keeping the final token's type.</p></div></span>
   
 </li>
 
@@ -316,9 +303,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>derives a single token from two tokens, keeping the first token&#39;s type.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>derives a single token from two tokens, keeping the first token's type.</p></div></span>
   
 </li>
 
@@ -340,9 +325,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>derives a single token from two tokens, keeping the second token&#39;s type.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>derives a single token from two tokens, keeping the second token's type.</p></div></span>
   
 </li>
 
@@ -568,6 +551,7 @@
 
       
     </ul>
+    
   
 
 
@@ -587,9 +571,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Finds all segments of the given type and collapses each in the given direction</p>
-
+    <p>Finds all segments of the given type and collapses each in the given
+direction</p>
 
   </div>
 </div>
@@ -631,9 +614,8 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if given, only the Segments falling in this range will be collapsed</p>
-</div>
+        <div class='inline'><p>if given, only the Segments falling in this
+range will be collapsed</p></div>
       
     </li>
   
@@ -696,9 +678,9 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Collapses first and last tokens inward, keeping the types of the tokens each is collapsed into. Convenience method for collapsing extraneous parentheses, brackets, etc. around whole values.</p>
-
+    <p>Collapses first and last tokens inward, keeping the types of the
+tokens each is collapsed into. Convenience method for collapsing
+extraneous parentheses, brackets, etc. around whole values.</p>
 
   </div>
 </div>
@@ -739,9 +721,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Derives a single token from the first and second tokens in the result, keeping the second token&#39;s type</p>
-
+    <p>Derives a single token from the first and second tokens in the
+result, keeping the second token's type</p>
 
   </div>
 </div>
@@ -780,9 +761,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Derives a single token from the last and next-to-last tokens in the result, keeping the next-to-last token&#39;s type</p>
-
+    <p>Derives a single token from the last and next-to-last tokens in the
+result, keeping the next-to-last token's type</p>
 
   </div>
 </div>
@@ -821,9 +801,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Derive a single segment by collapsing the given segment into an adjacent segment</p>
-
+    <p>Derive a single segment by collapsing the given segment into an adjacent
+segment</p>
 
   </div>
 </div>
@@ -841,9 +820,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>to collapse</p>
-</div>
+        <div class='inline'><p>to collapse</p></div>
       
     </li>
   
@@ -857,9 +834,11 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>If :forward, the given segment is collapsed into the subsequent segment. The subsequent segment&#39;s type is retained in the new segment. If :backward, the given segment is collapsed into the previous segment. The previous segment&#39;s type is retained in the new segment.</p>
-</div>
+        <div class='inline'><p>If :forward, the given segment
+is collapsed into the subsequent segment. The subsequent
+segment's type is retained in the new segment. If :backward,
+the given segment is collapsed into the previous segment. The
+previous segment's type is retained in the new segment.</p></div>
       
     </li>
   
@@ -876,9 +855,8 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if you attempt to collapse the initial segment backward, or the final segment forward</p>
-</div>
+        <div class='inline'><p>if you attempt to collapse the
+initial segment backward, or the final segment forward</p></div>
       
     </li>
   
@@ -936,9 +914,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Derives a single token from 2 or more tokens, keeping the first token&#39;s type</p>
-
+    <p>Derives a single token from 2 or more tokens, keeping the first token's
+type</p>
 
   </div>
 </div>
@@ -996,9 +973,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Derives a single token from 2 or more tokens, keeping the final token&#39;s type</p>
-
+    <p>Derives a single token from 2 or more tokens, keeping the final token's
+type</p>
 
   </div>
 </div>
@@ -1074,9 +1050,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>first of pair</p>
-</div>
+        <div class='inline'><p>first of pair</p></div>
       
     </li>
   
@@ -1090,9 +1064,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>second of pair</p>
-</div>
+        <div class='inline'><p>second of pair</p></div>
       
     </li>
   
@@ -1156,9 +1128,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>derives a single token from two tokens, keeping the first token&#39;s type</p>
-
+    <p>derives a single token from two tokens, keeping the first token's type</p>
 
   </div>
 </div>
@@ -1199,9 +1169,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>derives a single token from two tokens, keeping the second token&#39;s type</p>
-
+    <p>derives a single token from two tokens, keeping the second token's type</p>
 
   </div>
 </div>
@@ -1457,9 +1425,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>to replace</p>
-</div>
+        <div class='inline'><p>to replace</p></div>
       
     </li>
   
@@ -1473,9 +1439,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>replacement</p>
-</div>
+        <div class='inline'><p>replacement</p></div>
       
     </li>
   
@@ -1534,9 +1498,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>to replace</p>
-</div>
+        <div class='inline'><p>to replace</p></div>
       
     </li>
   
@@ -1550,9 +1512,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>replacement</p>
-</div>
+        <div class='inline'><p>replacement</p></div>
       
     </li>
   
@@ -1682,9 +1642,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>of segments to replace</p>
-</div>
+        <div class='inline'><p>of segments to replace</p></div>
       
     </li>
   
@@ -1698,9 +1656,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>for new derived replacement</p>
-</div>
+        <div class='inline'><p>for new derived replacement</p></div>
       
     </li>
   
@@ -1828,9 +1784,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>to replace</p>
-</div>
+        <div class='inline'><p>to replace</p></div>
       
     </li>
   
@@ -1844,9 +1798,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>type of the new segment</p>
-</div>
+        <div class='inline'><p>type of the new segment</p></div>
       
     </li>
   
@@ -1948,9 +1900,9 @@
 </div>
 
       <div id="footer">
-  Generated on Wed Aug 21 21:17:39 2024 by
+  Generated on Tue Dec 15 20:04:19 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.36 (ruby-2.7.8).
+  0.9.47 (ruby-2.7.8).
 </div>
 
     </div>

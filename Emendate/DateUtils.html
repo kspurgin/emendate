@@ -6,13 +6,13 @@
 <title>
   Module: Emendate::DateUtils
   
-    &mdash; Documentation by YARD 0.9.36
+    &mdash; Documentation by YARD 0.9.47
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Emendate::DateUtils";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -88,7 +90,8 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/emendate/date_utils.rb</dd>
+    <dd>lib/emendate/date_utils.rb
+</dd>
   </dl>
   
 </div>
@@ -125,9 +128,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>The shorter digits, expanded to follow the pattern of the given `year` value.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>The shorter digits, expanded to follow the pattern of the given <code>year</code> value.</p></div></span>
   
 </li>
 
@@ -149,9 +150,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>True if it&#39;s a possible range and it can&#39;t be a month/season.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>True if it's a possible range and it can't be a month/season.</p></div></span>
   
 </li>
 
@@ -261,9 +260,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>rubocop:todo Layout/LineLength determines whether the number following a year could be the end of a range beginning with that year rubocop:enable Layout/LineLength 2020-10 – false, the 10 has to be October rubocop:todo Layout/LineLength 2020-21 – true, the 21 could indicate 2021 as end of range, OR this could mean Spring 2020 rubocop:enable Layout/LineLength.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>rubocop:todo Layout/LineLength determines whether the number following a year could be the end of a range beginning with that year rubocop:enable Layout/LineLength 2020-10 -- false, the 10 has to be October rubocop:todo Layout/LineLength 2020-21 -- true, the 21 could indicate 2021 as end of range, OR this could mean Spring 2020 rubocop:enable Layout/LineLength.</p></div></span>
   
 </li>
 
@@ -395,14 +392,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>rubocop:todo Layout/LineLength rubocop:enable Layout/LineLength.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>rubocop:todo Layout/LineLength rubocop:enable Layout/LineLength.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 
@@ -422,9 +418,9 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the shorter digits, expanded to follow the pattern of the given `year` value. Examples: returns 2010 for 2020-10; returns 1999 for 1998-9.</p>
-
+    <p>Returns the shorter digits, expanded to follow the pattern
+of the given <code>year</code> value. Examples: returns 2010 for 2020-10; returns
+1999 for 1998-9.</p>
 
   </div>
 </div>
@@ -442,9 +438,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the known full year</p>
-</div>
+        <div class='inline'><p>the known full year</p></div>
       
     </li>
   
@@ -458,9 +452,8 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the following shorter digit string to be expanded</p>
-</div>
+        <div class='inline'><p>the following shorter digit string to be
+expanded</p></div>
       
     </li>
   
@@ -477,9 +470,9 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the shorter digits, expanded to follow the pattern of the given `year` value. Examples: returns 2010 for 2020-10; returns 1999 for 1998-9</p>
-</div>
+        <div class='inline'><p>the shorter digits, expanded to follow the pattern
+of the given <code>year</code> value. Examples: returns 2010 for 2020-10; returns
+1999 for 1998-9</p></div>
       
     </li>
   
@@ -523,9 +516,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns true if it&#39;s a possible range and it can&#39;t be a month/season.</p>
-
+    <p>Returns true if it's a possible range and it can't be a
+month/season.</p>
 
   </div>
 </div>
@@ -543,9 +535,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>representing known year</p>
-</div>
+        <div class='inline'><p>representing known year</p></div>
       
     </li>
   
@@ -559,9 +549,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>representing ambiguous number</p>
-</div>
+        <div class='inline'><p>representing ambiguous number</p></div>
       
     </li>
   
@@ -578,9 +566,8 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>true if it&#39;s a possible range and it can&#39;t be a month/season</p>
-</div>
+        <div class='inline'><p>true if it's a possible range and it can't be a
+month/season</p></div>
       
     </li>
   
@@ -639,9 +626,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>when max_month_number_handling == :edtf_level_1</p>
-</div>
+        <div class='inline'><p>when max_month_number_handling == :edtf_level_1</p></div>
       
     </li>
   
@@ -653,9 +638,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>when max_month_number_handling == :edtf_level_2</p>
-</div>
+        <div class='inline'><p>when max_month_number_handling == :edtf_level_2</p></div>
       
     </li>
   
@@ -667,9 +650,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>when max_month_number_handling == :months</p>
-</div>
+        <div class='inline'><p>when max_month_number_handling == :months</p></div>
       
     </li>
   
@@ -728,9 +709,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>when max_month_number_handling == :months</p>
-</div>
+        <div class='inline'><p>when max_month_number_handling == :months</p></div>
       
     </li>
   
@@ -742,9 +721,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>otherwise</p>
-</div>
+        <div class='inline'><p>otherwise</p></div>
       
     </li>
   
@@ -800,9 +777,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>month abbreviation</p>
-</div>
+        <div class='inline'><p>month abbreviation</p></div>
       
     </li>
   
@@ -882,9 +857,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>full month name</p>
-</div>
+        <div class='inline'><p>full month name</p></div>
       
     </li>
   
@@ -936,9 +909,13 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>rubocop:todo Layout/LineLength determines whether the number following a year could be the end of a range beginning with that year rubocop:enable Layout/LineLength 2020-10 – false, the 10 has to be October rubocop:todo Layout/LineLength 2020-21 – true, the 21 could indicate 2021 as end of range, OR this could mean Spring 2020 rubocop:enable Layout/LineLength</p>
-
+    <p>rubocop:todo Layout/LineLength
+determines whether the number following a year could be the end of a range beginning with that year
+rubocop:enable Layout/LineLength
+2020-10 -- false, the 10 has to be October
+rubocop:todo Layout/LineLength
+2020-21 -- true, the 21 could indicate 2021 as end of range, OR this could mean Spring 2020
+rubocop:enable Layout/LineLength</p>
 
   </div>
 </div>
@@ -956,9 +933,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>representing known year</p>
-</div>
+        <div class='inline'><p>representing known year</p></div>
       
     </li>
   
@@ -972,9 +947,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>representing ambiguous number</p>
-</div>
+        <div class='inline'><p>representing ambiguous number</p></div>
       
     </li>
   
@@ -1086,9 +1059,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if segment literals can be converted to a valid date</p>
-</div>
+        <div class='inline'><p>if segment literals can be converted to a valid date</p></div>
       
     </li>
   
@@ -1100,9 +1071,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>otherwise</p>
-</div>
+        <div class='inline'><p>otherwise</p></div>
       
     </li>
   
@@ -1180,9 +1149,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if 1 to 31</p>
-</div>
+        <div class='inline'><p>if 1 to 31</p></div>
       
     </li>
   
@@ -1194,9 +1161,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>otherwise</p>
-</div>
+        <div class='inline'><p>otherwise</p></div>
       
     </li>
   
@@ -1276,9 +1241,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if 1 to 12</p>
-</div>
+        <div class='inline'><p>if 1 to 12</p></div>
       
     </li>
   
@@ -1290,9 +1253,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>otherwise</p>
-</div>
+        <div class='inline'><p>otherwise</p></div>
       
     </li>
   
@@ -1372,9 +1333,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if is <span class='object_link'><a href="#valid_month%3F-instance_method" title="Emendate::DateUtils#valid_month? (method)">#valid_month?</a></span> or <span class='object_link'><a href="#valid_season%3F-instance_method" title="Emendate::DateUtils#valid_season? (method)">#valid_season?</a></span></p>
-</div>
+        <div class='inline'><p>if is <span class='object_link'><a href="#valid_month%3F-instance_method" title="Emendate::DateUtils#valid_month? (method)">#valid_month?</a></span> or <span class='object_link'><a href="#valid_season%3F-instance_method" title="Emendate::DateUtils#valid_season? (method)">#valid_season?</a></span></p></div>
       
     </li>
   
@@ -1386,9 +1345,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>otherwise</p>
-</div>
+        <div class='inline'><p>otherwise</p></div>
       
     </li>
   
@@ -1468,9 +1425,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if is a valid EDTF season/quarter/semester indicator</p>
-</div>
+        <div class='inline'><p>if is a valid EDTF season/quarter/semester indicator</p></div>
       
     </li>
   
@@ -1482,9 +1437,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>otherwise</p>
-</div>
+        <div class='inline'><p>otherwise</p></div>
       
     </li>
   
@@ -1539,14 +1492,11 @@
     
   <div class="note todo">
     <strong>TODO:</strong>
-    <div class='inline'>
-<p>Years shouldn&#39;t have to be fewer than 4 digits - check/fix this assumption</p>
-</div>
+    <div class='inline'><p>Years shouldn't have to be fewer than 4 digits - check/fix this assumption</p></div>
   </div>
 
-
-<p>rubocop:todo Layout/LineLength rubocop:enable Layout/LineLength</p>
-
+<p>rubocop:todo Layout/LineLength
+rubocop:enable Layout/LineLength</p>
 
   </div>
 </div>
@@ -1594,9 +1544,9 @@
 </div>
 
       <div id="footer">
-  Generated on Wed Aug 21 21:17:39 2024 by
+  Generated on Tue Dec 15 20:04:18 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.36 (ruby-2.7.8).
+  0.9.47 (ruby-2.7.8).
 </div>
 
     </div>

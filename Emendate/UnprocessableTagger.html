@@ -6,13 +6,13 @@
 <title>
   Class: Emendate::UnprocessableTagger
   
-    &mdash; Documentation by YARD 0.9.36
+    &mdash; Documentation by YARD 0.9.47
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Emendate::UnprocessableTagger";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -94,16 +96,16 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/emendate/unprocessable_tagger.rb</dd>
+    <dd>lib/emendate/unprocessable_tagger.rb
+</dd>
   </dl>
   
 </div>
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>Returns a single DateTypes::Error with error type :unprocessable if date string matches a known unsupported pattern</p>
-
+    <p>Returns a single DateTypes::Error with error type
+:unprocessable if date string matches a known unsupported pattern</p>
 
   </div>
 </div>
@@ -132,7 +134,10 @@
   <span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>^\d{3,4}S\d+$</span><span class='regexp_end'>/</span></span><span class='comma'>,</span>
   <span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>\d{4}-\d{2}-xx</span><span class='regexp_end'>/</span></span><span class='comma'>,</span>
   <span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>^Unknown-\d{1,2}-Unknown$</span><span class='regexp_end'>/i</span></span><span class='comma'>,</span>
-  <span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>^\d{1,2}\/\d\(\d\)\/\d{4}$</span><span class='regexp_end'>/</span></span>
+  <span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>^\d{1,2}\/\d\(\d\)\/\d{4}$</span><span class='regexp_end'>/</span></span><span class='comma'>,</span>
+  <span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>\d{1,2}(?:-|\/)\d{1,2}(?:-|\/)\?</span><span class='regexp_end'>/</span></span><span class='comma'>,</span>
+  <span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>^&amp;</span><span class='regexp_end'>/</span></span><span class='comma'>,</span>
+  <span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>^\.\d{1,2}$</span><span class='regexp_end'>/</span></span>
 <span class='rbracket'>]</span></pre></dd>
       
         <dt id="Re-constant" class="">Re =
@@ -180,6 +185,7 @@
 
       
     </ul>
+    
   
     <h2>
       Instance Method Summary
@@ -229,14 +235,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>A new instance of UnprocessableTagger.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>A new instance of UnprocessableTagger.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 <div id="constructor_details" class="method_details_list">
@@ -253,9 +258,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns a new instance of UnprocessableTagger.</p>
-
+    <p>Returns a new instance of UnprocessableTagger.</p>
 
   </div>
 </div>
@@ -268,13 +271,13 @@
       <pre class="lines">
 
 
-29
-30
-31
-32</pre>
+32
+33
+34
+35</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/emendate/unprocessable_tagger.rb', line 29</span>
+      <pre class="code"><span class="info file"># File 'lib/emendate/unprocessable_tagger.rb', line 32</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_initialize'>initialize</span><span class='lparen'>(</span><span class='id identifier rubyid_tokens'>tokens</span><span class='rparen'>)</span>
   <span class='ivar'>@tokens</span> <span class='op'>=</span> <span class='id identifier rubyid_tokens'>tokens</span>
@@ -343,9 +346,6 @@
       <pre class="lines">
 
 
-34
-35
-36
 37
 38
 39
@@ -354,10 +354,13 @@
 42
 43
 44
-45</pre>
+45
+46
+47
+48</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/emendate/unprocessable_tagger.rb', line 34</span>
+      <pre class="code"><span class="info file"># File 'lib/emendate/unprocessable_tagger.rb', line 37</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_call'>call</span>
   <span class='kw'>return</span><span class='lparen'>(</span><span class='const'>Success</span><span class='lparen'>(</span><span class='id identifier rubyid_tokens'>tokens</span><span class='rparen'>)</span><span class='rparen'>)</span> <span class='kw'>unless</span> <span class='id identifier rubyid_str'>str</span><span class='period'>.</span><span class='id identifier rubyid_match?'>match?</span><span class='lparen'>(</span><span class='const'><span class='object_link'><a href="#Re-constant" title="Emendate::UnprocessableTagger::Re (constant)">Re</a></span></span><span class='rparen'>)</span>
@@ -381,9 +384,9 @@
 </div>
 
       <div id="footer">
-  Generated on Wed Aug 21 21:17:40 2024 by
+  Generated on Tue Dec 15 20:04:19 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.36 (ruby-2.7.8).
+  0.9.47 (ruby-2.7.8).
 </div>
 
     </div>
