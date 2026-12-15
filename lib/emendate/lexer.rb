@@ -21,6 +21,7 @@ module Emendate
       ">" => :angle_bracket_close,
       "'" => :apostrophe,
       ":" => :colon,
+      ";" => :semicolon,
       "," => :comma,
       "{" => :curly_bracket_open,
       "}" => :curly_bracket_close,

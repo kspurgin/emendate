@@ -13,7 +13,7 @@ module Emendate
 
     # Segment types to be treated as date separators after initial date
     # segmentation and application of modifiers
-    SEPTYPES = %i[and or comma pipe]
+    SEPTYPES = %i[and or comma pipe semicolon]
 
     def initialize(tokens)
       @origtokens = tokens
