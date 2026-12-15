@@ -27,10 +27,6 @@ module Emendate
     end
 
     def call
-      if processed.state == :final_check_failure
-        return translate_failure(processed)
-      end
-
       dates_to_map(processed.result.dates)
         .map { |pdate| translate_date(pdate) }
         .each { |result| translation.add_value(result) }
