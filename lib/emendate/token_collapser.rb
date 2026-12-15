@@ -96,6 +96,13 @@ module Emendate
           segs = result.extract(%i[number4 comma month number1or2]).segments
           result.collapse_segment(segs[1], :backward)
         end
+      when /.*number1or2 colon number1or2 colon number1or2.*/
+        proc do
+          segs = result.extract(
+            %i[number1or2 colon number1or2 colon number1or2]
+          ).segments
+          result.replace_segs_with_new_type(segs: segs, type: :timestamp)
+        end
       when /.*apostrophe letter_s.*/
         proc { result.collapse_segments_forward(%i[apostrophe letter_s]) }
       when /.*apostrophe number1or2.*/

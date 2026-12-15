@@ -94,7 +94,7 @@ module Emendate
         proc { replace_slash_with_hyphen }
       when /.*era_ce.*/
         proc { remove_ce_eras }
-      when /.*letter_t number1or2 colon.*/
+      when /.*letter_t timestamp.*/
         proc { remove_time_parts }
       when /.*number3 uncertainty_digits.*/
         proc { decade_as_year }
@@ -302,20 +302,19 @@ module Emendate
           %i[letter_t number1or2 colon number1or2 colon number1or2 hyphen
             number1or2]
         ).segments
-      when /.*letter_t number1or2 colon number1or2 colon number1or2 letter_z.*/
+      when /.*letter_t timestamp letter_z.*/
         result.extract(
-          %i[letter_t number1or2 colon number1or2 colon number1or2 letter_z]
+          %i[letter_t timestamp letter_z]
         ).segments
       # rubocop:todo Layout/LineLength
-      when /.*letter_t number1or2 colon number1or2 colon number1or2 plus number1or2 colon number1or2.*/
+      when /.*letter_t timestamp plus number1or2 colon number1or2.*/
         # rubocop:enable Layout/LineLength
-        pattern = %i[letter_t number1or2 colon number1or2 colon number1or2 plus
-          number1or2 colon number1or2]
+        pattern = %i[letter_t timestamp plus number1or2 colon number1or2]
         result.extract(pattern).segments
         # the following must come last as it is a substring of the previous
-      when /.*letter_t number1or2 colon number1or2 colon number1or2.*/
+      when /.*letter_t timestamp.*/
         result.extract(
-          %i[letter_t number1or2 colon number1or2 colon number1or2]
+          %i[letter_t timestamp]
         ).segments
       end
     end
