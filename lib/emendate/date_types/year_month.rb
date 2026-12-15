@@ -51,6 +51,9 @@ module Emendate
         has_x_date_parts(2)
         has_one_part_of_type(:year)
         has_one_part_of_type(:month)
+        Date.new(year, month, 1)
+      rescue Date::Error
+        raise Emendate::InvalidDateError
       end
 
       def process_qualifiers

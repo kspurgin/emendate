@@ -78,6 +78,7 @@ module Emendate
           state: state, proc: proc { step.call(tokens) }
         )
       end
+      _datetypes_checked = yield datetypes_check
       _final_checked = yield final_check
 
       @history[:done] = nil
@@ -97,13 +98,13 @@ module Emendate
       history.each do |state, val|
         puts state
         outval = if val.is_a?(String)
-          val
-        elsif val.respond_to?(:segments) && val.empty?
-          val.norm
-        elsif val.respond_to?(:types)
-          "types: #{val.types.inspect}\n  "\
-            "qualifiers: #{val.qualifiers.map(&:type)}"
-        end
+                   val
+                 elsif val.respond_to?(:segments) && val.empty?
+                   val.norm
+                 elsif val.respond_to?(:types)
+                   "types: #{val.types.inspect}\n  "\
+                     "qualifiers: #{val.qualifiers.map(&:type)}"
+                 end
         puts "  #{outval}" if outval
       end
       nil
@@ -145,6 +146,25 @@ module Emendate
       step.call
     rescue => e
       Failure(e)
+    end
+
+    def datetypes_check
+      if tokens.date_parts.all? do |d|
+          d.is_a?(Emendate::DateTypes::Error) && d.error_type == :invalid
+        end
+        message = "All identified dates are invalid"
+        errors << message
+        history[:datetypes_check_failure] = message
+        @tokens = Emendate::SegmentSet.new(
+          segments: [Emendate::DateTypes::Error.new(
+            sources: tokens, error_type: :invalid
+          )]
+        )
+        Failure(self)
+      else
+        history[:datetypes_check_passed] = nil
+        Success(self)
+      end
     end
 
     def final_check
