@@ -9,12 +9,27 @@ RSpec.describe Emendate::FormatStandardizer do
     let(:tokens) { prepped_for(string: string, target: described_class) }
     let(:result) { subject.types }
 
+    context "with ##th & ##th century, unmarked" do
+      before do
+        Emendate.config.options.final_check_failure_handling = :collapse_unhandled
+      end
+      after { Emendate.reset_config }
+
+      let(:string) { "19th & 20th century, unmarked" }
+
+      it "replaces question with rangedateopen_date_type" do
+        expect(result).to eq(%i[number1or2 century and number1or2 century comma
+                                unknown])
+        expect(subject.lexeme).to eq(string)
+      end
+    end
+
     context "with ####-?" do
       let(:string) { "1984-?" }
 
       it "replaces question with rangedateopen_date_type" do
         expect(result).to eq(%i[number4 range_indicator
-          rangedateendunknown_date_type])
+                                rangedateendunknown_date_type])
         expect(subject.lexeme).to eq(string)
       end
     end
@@ -25,7 +40,7 @@ RSpec.describe Emendate::FormatStandardizer do
 
       it "replaces question with rangedateopen_date_type" do
         expect(result).to eq(%i[rangedatestartunknown_date_type range_indicator
-          number4])
+                                number4])
         expect(subject.lexeme).to eq(string)
       end
     end
@@ -37,8 +52,8 @@ RSpec.describe Emendate::FormatStandardizer do
         expect(subject.lexeme).to eq(string)
         expect(result).to eq(
           %i[partial number4 letter_s
-            range_indicator
-            partial number4 letter_s]
+             range_indicator
+             partial number4 letter_s]
         )
       end
     end
@@ -70,7 +85,7 @@ RSpec.describe Emendate::FormatStandardizer do
         expect(subject.lexeme).to eq(string)
         expect(result).to eq(
           %i[partial number1or2 century range_indicator partial number1or2
-            century]
+             century]
         )
       end
     end
@@ -187,7 +202,7 @@ RSpec.describe Emendate::FormatStandardizer do
 
       it "segments as expected" do
         expect(result).to eq(%i[rangedatestartopen_date_type range_indicator
-          number4 number1or2])
+                                number4 number1or2])
         expect(subject.lexeme).to eq(string)
       end
     end
@@ -209,7 +224,7 @@ RSpec.describe Emendate::FormatStandardizer do
       it "appends open end date type" do
         expect(subject.lexeme).to eq(string)
         expect(result).to eq(%i[number4 range_indicator
-          rangedateendopen_date_type])
+                                rangedateendopen_date_type])
       end
 
       context "with ending_slash: :unknown" do
@@ -218,7 +233,7 @@ RSpec.describe Emendate::FormatStandardizer do
         it "appends unknown end date type" do
           expect(subject.lexeme).to eq(string)
           expect(result).to eq(%i[number4 range_indicator
-            rangedateendunknown_date_type])
+                                  rangedateendunknown_date_type])
         end
       end
     end
@@ -229,7 +244,7 @@ RSpec.describe Emendate::FormatStandardizer do
       it "appends open end date type" do
         expect(subject.lexeme).to eq(string)
         expect(result).to eq(%i[number4 range_indicator
-          rangedateendopen_date_type])
+                                rangedateendopen_date_type])
       end
     end
 
@@ -276,7 +291,7 @@ RSpec.describe Emendate::FormatStandardizer do
       it "segments as expected" do
         expect(subject.lexeme).to eq(string)
         expect(result).to eq(%i[number4 range_indicator
-          rangedateendunknown_date_type])
+                                rangedateendunknown_date_type])
       end
     end
 
@@ -286,10 +301,10 @@ RSpec.describe Emendate::FormatStandardizer do
       it "segments as expected" do
         expect(subject.lexeme).to eq(string)
         expect(result).to eq(%i[month number1or2 number4
-          hyphen
-          month number1or2 number4
-          and
-          month number1or2 number4])
+                                hyphen
+                                month number1or2 number4
+                                and
+                                month number1or2 number4])
       end
     end
   end
