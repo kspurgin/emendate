@@ -9,6 +9,15 @@ RSpec.describe Emendate::TokenCollapser do
     let(:tokens) { prepped_for(string: string, target: described_class) }
     let(:result) { subject.types }
 
+    context "with ####-##-## ##:##:##" do
+      let(:string) { "2016-01-01 00:40:31" }
+
+      it "collapses as expected" do
+        expect(result).to eq(%i[number4 number1or2 number1or2 timestamp])
+        expect(subject.lexeme).to eq(string)
+      end
+    end
+
     context "with ../####-@@" do
       let(:string) { "../2002-04" }
 
