@@ -44,6 +44,7 @@ module Emendate
       else
         transform_separators(separators)
       end
+
     rescue Emendate::InvalidDateError => e
       Failure(Emendate::SegmentSet.new(segments: [
         Emendate::DateTypes::Error.new(
@@ -297,6 +298,10 @@ module Emendate
         month: month.literal,
         day: day.literal,
         sources: pieces.segments)
+    rescue Emendate::InvalidDateError => e
+        Emendate::DateTypes::Error.new(
+          sources: pieces, error_type: :invalid, exception: e
+        )
     end
 
     def create_year_month_datetype(pieces)
@@ -305,6 +310,10 @@ module Emendate
       Emendate::DateTypes::YearMonth.new(year: year.literal,
         month: month.literal,
         sources: pieces.segments)
+    rescue Emendate::InvalidDateError => e
+        Emendate::DateTypes::Error.new(
+          sources: pieces, error_type: :invalid, exception: e
+        )
     end
 
     def create_year_season_datetype(pieces)
@@ -313,6 +322,10 @@ module Emendate
       Emendate::DateTypes::YearSeason.new(year: year.literal,
         season: month.literal,
         sources: pieces.segments)
+    rescue Emendate::InvalidDateError => e
+        Emendate::DateTypes::Error.new(
+          sources: pieces, error_type: :invalid, exception: e
+        )
     end
 
     def create_year_datetype(pieces)

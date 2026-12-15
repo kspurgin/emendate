@@ -10,6 +10,27 @@ RSpec.describe Emendate::DateSegmenter do
   let(:types) { result.types }
   let(:warnings) { result.warnings }
 
+  context "with VR/##/####" do
+    let(:string) { "VR/23/1984" }
+
+    it "segments as expected" do
+      expect(types).to eq(%i[untokenizable_date_type])
+      expect(result.lexeme).to eq(string)
+    end
+
+    context "with CollectionSpace dialect options" do
+      before do
+        Emendate.config.options.final_check_failure_handling = :collapse_unhandled
+      end
+      after { Emendate.reset_config }
+
+      it "segments as expected" do
+        expect(types).to eq(%i[unknown invalid_date_type])
+        expect(result.lexeme).to eq(string)
+      end
+    end
+  end
+
   context "with #### and #### or ####-####" do
     let(:string) { "1932 and 1942 or 1948-1949" }
 
