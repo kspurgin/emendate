@@ -25,8 +25,11 @@ module Emendate
         @granularity_level = :year
       end
 
-      # @return [true]
-      def range? = true
+      # @return [Boolean] false when a before date is treated as a point
+      def range?
+        !(range_switch == :before &&
+          Emendate.options.before_date_treatment == :point)
+      end
 
       private
 

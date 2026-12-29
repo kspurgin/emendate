@@ -65,6 +65,9 @@ module Emendate
       def validatable? = true
 
       def range?
+        return false if range_switch == :before &&
+          Emendate.options.before_date_treatment == :point
+
         !(partial_indicator.nil? && range_switch.nil?)
       end
 

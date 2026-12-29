@@ -108,6 +108,9 @@ When `dialect: :collectionspace`, this is automatically set to `:naive`, so that
 What is this?:: Whether to treat a date like "before 1950" or "pre-1950" as a range
 Default value:: `:point` ("before 1950" will be treated as a single date point, with earliest and latest date 1949-12-31)
 
+The same setting applies to periods such as "before 1990s": in point mode,
+both bounds are 1989-12-31 and `inclusive_range` is false.
+
 **Alternate values**
 
 * `:range` ("before 1950" will be treated as a range, with the value of https://github.com/kspurgin/emendate/blob/main/docs/options.adoc#open_unknown_start_date[`:open_unknown_start_date`] as the earliest date, and 1949-12-31 as the latest date)
